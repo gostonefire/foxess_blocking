@@ -1,0 +1,14 @@
+[package]
+name = "foxess_blocking"
+version = "0.1.0"
+edition = "2024"
+description = "Blocking wrapper crate for foxess (sync reqwest backend)"
+license = "MIT OR Apache-2.0"
+repository = "<your-repo-url>"
+readme = "README.md"
+
+[dependencies]
+foxess = { git = "https://github.com/gostonefire/foxess.git", tag = "v0.1.0", default-features = false, features = ["blocking"] }
+
+[dev-dependencies]
+thiserror = "2.0"
